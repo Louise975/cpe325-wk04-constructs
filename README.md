@@ -6,7 +6,7 @@
 ## Environment (exact versions)
 - Python: 3.14.2 (run: python --version)
 - Editor: <Jerson + 3.14.2>
-- OS: <Windows 11 >
+- OS: <Windows 10 >
 ## How to run
 ```bash
 python --version

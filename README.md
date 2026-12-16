@@ -1,12 +1,12 @@
 # CPE325.23 Week 4 Lab - Programming Constructs
 ## Team
-- Name 1 (role: coder/tester/recorder)
-- Name 2 (role: ...)
-- Name 3 (role: ...)
+- John Louise Layno (role: tester)
+- Jeveyly Golpa (role: coder)
+- Jerson Fernandez (role: recorder)
 ## Environment (exact versions)
-- Python: 3.x.x (run: python --version)
-- Editor: <name + version>
-- OS: <e.g., Windows 11 / Ubuntu 22.04>
+- Python: 3.14.2 (run: python --version)
+- Editor: <Jerson + 3.14.2>
+- OS: <Windows 11 >
 ## How to run
 ```bash
 python --version

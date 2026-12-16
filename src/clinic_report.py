@@ -23,7 +23,7 @@ def zero_days(days):
 
 
 if __name__ == "__main__":
-    sample = [0, 0, 0, 0, 0, 0, 0]
+    sample = [10, 0, 5, 5, 10, 5, 5]
     print("input:", sample)
     print("total:", total_patients(sample))
     print("average:", average_patients(sample))

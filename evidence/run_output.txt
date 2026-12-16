@@ -1,0 +1,13 @@
+input: [12, 15, 0, 14, 18, 0, 16]
+total: 75
+average: 10.714285714285714
+zero days: 2
+
+Runtime: 0.000087s
+
+input: [0, 0, 0, 0, 0, 0, 0]
+total: 0
+average: 0.0
+zero days: 7
+
+Runtime: 0.004051s

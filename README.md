@@ -1,7 +1,7 @@
 # CPE325.23 Week 4 Lab - Programming Constructs
 ## Team
 - John Louise Layno (role: tester)
-- Jeveyly Golpa (role: coder)
+- Jeverly Golpa (role: coder)
 - Jerson Fernandez (role: recorder)
 ## Environment (exact versions)
 - Python: 3.14.2 (run: python --version)
